@@ -1,0 +1,123 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.9 Chrome/134.0.6998.205 Electron/35.4.0 Safari/537.36" version="27.0.9">
+  <diagram name="Page-1" id="R0JOep_fb0z2qbR3yYp1">
+    <mxGraphModel dx="1603" dy="963" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-5" value="&lt;span style=&quot;font-size: 19px;&quot;&gt;Cau&lt;/span&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="330" width="370" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-6" value="&lt;span&gt;- ten: string&lt;/span&gt;&lt;div&gt;&lt;span&gt;- vi tri :string:&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;- namXayDung: int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;- ChieuDai: float&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;- ChieuRong: float&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;b&gt;&lt;u&gt;- TaiTrongToiDa:&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- ketCau :ketcau&lt;/div&gt;&lt;div&gt;- danhSachVatLieu:list&amp;lt;vatlieu&amp;gt;&lt;/div&gt;&lt;div&gt;-lichSukiemTra: list&amp;lt;kiemtra&amp;gt;&lt;/div&gt;&lt;div&gt;-lichSuBaoTri:list&amp;lt;BaoTri&amp;gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=19;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-5">
+          <mxGeometry y="26" width="370" height="254" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-7" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-5">
+          <mxGeometry y="280" width="370" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-8" value="+ themCau:void&lt;div&gt;+ xoaCau: void&lt;/div&gt;&lt;div&gt;+ timKiemCau: void&lt;/div&gt;&lt;div&gt;+ xuatRaThongTinCau: void&lt;/div&gt;&lt;div&gt;+ Tinh tuoiCau:float&lt;/div&gt;&lt;div&gt;+TinhHeSoTaiTrong:float&amp;nbsp; &amp;nbsp;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=19;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-5">
+          <mxGeometry y="288" width="370" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-10" value="" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="520" y="780" as="sourcePoint" />
+            <mxPoint x="520" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-19" value="kiemtra" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="350" y="890" width="360" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-20" value="+NgayKiemTra: Date&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=19;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-19">
+          <mxGeometry y="26" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-21" value="+doiKiemTra: doikiemtra" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=19;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-19">
+          <mxGeometry y="52" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-22" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;+trangTraiCau:traithaicau&lt;/font&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-19">
+          <mxGeometry y="78" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-25" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;baocao&lt;/font&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="1130" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-26" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;+taoBaoCao: void&lt;/font&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-25">
+          <mxGeometry y="26" width="250" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-30" value="1..*" style="endArrow=open;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;edgeStyle=orthogonalEdgeStyle;align=left;verticalAlign=bottom;rounded=0;fontSize=17;" edge="1" parent="1">
+          <mxGeometry x="-0.6" y="10" relative="1" as="geometry">
+            <mxPoint x="520" y="994" as="sourcePoint" />
+            <mxPoint x="520" y="1124" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-32" value="1" style="endArrow=open;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;edgeStyle=orthogonalEdgeStyle;align=left;verticalAlign=bottom;rounded=0;fontSize=17;" edge="1" parent="1">
+          <mxGeometry x="-0.5385" y="10" relative="1" as="geometry">
+            <mxPoint x="520" y="1200" as="sourcePoint" />
+            <mxPoint x="520" y="1330" as="targetPoint" />
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-33" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;baotri&lt;/font&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="1330" width="320" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-34" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;+NgayBaoTri: Date&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;+trangThaiBaoTri:trangthaibaotr&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;i&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;+doiBaoTri:doibaotri&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;+chiPhiDukien:float&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;+VatLieuSuDung:list&amp;lt;sudung&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-33">
+          <mxGeometry y="26" width="320" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-38" value="" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="210" y="1420" as="sourcePoint" />
+            <mxPoint x="370" y="1420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-39" value="&lt;span style=&quot;font-size: 19px; text-align: left;&quot;&gt;trangthaibaotr&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 19px; text-align: left; background-color: transparent;&quot;&gt;i&lt;/span&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1400" width="190" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-40" value="&amp;nbsp;&lt;font style=&quot;font-size: 19px;&quot;&gt;da le ke hoach&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;&amp;nbsp;dang thuc hien&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;hoan thanh&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;trif hoan&lt;/font&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-39">
+          <mxGeometry y="26" width="190" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-43" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;Date&lt;/font&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1130" width="210" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-44" value="+ field: type" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-43">
+          <mxGeometry y="26" width="210" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-45" value="+ field: type" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-43">
+          <mxGeometry y="52" width="210" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-46" value="+ field: type" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-43">
+          <mxGeometry y="110" width="210" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-47" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.406;entryY=-0.028;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="FP_-jQdHPOG50Pqavr3e-43">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="340" y="950" as="sourcePoint" />
+            <mxPoint x="250" y="1000" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="105" y="950" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-48" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="370" y="1370" as="sourcePoint" />
+            <mxPoint x="200" y="1270" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="200" y="1370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-49" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="690" y="1430" as="sourcePoint" />
+            <mxPoint x="850" y="1430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-50" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;doibaotri&lt;/font&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="1370" width="330" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-52" value="+ field: type" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-50">
+          <mxGeometry y="26" width="330" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="FP_-jQdHPOG50Pqavr3e-53" value="+ field: type" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="FP_-jQdHPOG50Pqavr3e-50">
+          <mxGeometry y="52" width="330" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
